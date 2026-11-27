@@ -1,5 +1,6 @@
 {
   "name": "reaterm",
+  "author": "Praneeth Vadlapati",
   "version": "0.0.2",
   "description": "TypeScript adapter for the ReaTerm native read-only terminal",
   "type": "module",
